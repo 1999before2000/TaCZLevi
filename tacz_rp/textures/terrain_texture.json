@@ -1,0 +1,18 @@
+{
+  "resource_pack_name": "tacz",
+  "texture_name": "atlas.terrain",
+  "texture_data": {
+    "tacz_gun_smith_table": {
+      "textures": "textures/blocks/tacz_gun_smith_table"
+    },
+    "tacz_ammo_workbench": {
+      "textures": "textures/blocks/tacz_ammo_workbench"
+    },
+    "tacz_attachment_workbench": {
+      "textures": "textures/blocks/tacz_attachment_workbench"
+    },
+    "tacz_target": {
+      "textures": "textures/blocks/tacz_target"
+    }
+  }
+}

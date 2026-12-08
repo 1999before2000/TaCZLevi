@@ -1,0 +1,58 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "TACZ Bedrock",
+    "description": "TaCZ Bedrock 1.2.0-beta.1 behavior pack (v1.7.0 M13: direct in-world workbench tap open bridge, green craft actionbar feedback, contextual Refit vanilla HUD hiding [keeps hotbar & top bar], authoritative ballistics, Ammo Box storage UI, 70 guns, 25 ammos, 128 attachments & 199 recipes).",
+    "uuid": "5b984bb6-ecdd-4135-a04b-151c0a230eb3",
+    "version": [
+      1,
+      7,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      80
+    ]
+  },
+  "dependencies": [
+    {
+      "uuid": "6f31b787-038a-4dc3-9d62-137d84c25b3a",
+      "version": [
+        1,
+        7,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.16.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "1.3.0"
+    }
+  ],
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "04f383ff-3f36-41ae-a444-98d86cd5645d",
+      "version": [
+        1,
+        7,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "9c4d1e2a-7b38-4f51-a210-6e8b9c3d4f01",
+      "version": [
+        1,
+        7,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ]
+}
